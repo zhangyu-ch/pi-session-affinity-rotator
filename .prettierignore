@@ -1,0 +1,5 @@
+.planning/
+.pi-subagents/
+node_modules/
+package-lock.json
+*.tgz

@@ -1,0 +1,5 @@
+{
+  "auto": false,
+  "threshold": 3,
+  "errorStatuses": [401, 403, 408, 425, 429, "500-599"]
+}

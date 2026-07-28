@@ -1,0 +1,56 @@
+{
+  "name": "pi-session-affinity-rotator",
+  "version": "0.1.0",
+  "description": "Rotate Pi provider session-affinity identifiers without losing local conversation history.",
+  "type": "module",
+  "license": "MIT",
+  "author": "zhangyu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangyu-ch/pi-session-affinity-rotator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhangyu-ch/pi-session-affinity-rotator/issues"
+  },
+  "homepage": "https://github.com/zhangyu-ch/pi-session-affinity-rotator#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "session-affinity",
+    "prompt-cache",
+    "gateway"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "affinity-rotator.example.json"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --import tsx --test test/extension.test.ts test/config.test.ts test/runtime-integration.test.ts",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm run typecheck && npm test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.82.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "0.82.1",
+    "@earendil-works/pi-coding-agent": "0.82.1",
+    "@types/node": "^24.0.0",
+    "prettier": "^3.9.6",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}
